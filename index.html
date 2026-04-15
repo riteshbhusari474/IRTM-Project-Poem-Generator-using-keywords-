@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Poem Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Keyword-Based Poem Generator</h1>
+
+        <textarea id="inputText" placeholder="Enter your paragraph here..."></textarea>
+
+        <button onclick="generatePoem()">Generate Poem</button>
+
+        <div class="output">
+            <h3>Extracted Keywords:</h3>
+            <p id="keywords"></p>
+
+            <h3>Generated Poem:</h3>
+            <pre id="poem"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
